@@ -16,7 +16,7 @@ use std::rc::Rc;
 
 fn main() {
     let app = Application::builder()
-        .application_id("org.x.webapp-manager-rs")
+        .application_id("org.x.sitedock")
         .build();
     app.connect_activate(build_ui);
     app.run();
@@ -29,7 +29,7 @@ fn build_ui(app: &Application) {
 
     let window = ApplicationWindow::builder()
         .application(app)
-        .title("Web Apps (Rust)")
+        .title("SiteDock")
         .default_width(1100)
         .default_height(700)
         .build();

@@ -1703,6 +1703,24 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b2aa850e253778c88a04c3d7323b043aeda9d3e30d5971937c1855769763678e"
 
 [[package]]
+name = "sitedock"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "gio",
+ "glib",
+ "gtk4",
+ "image",
+ "rand 0.8.5",
+ "regex",
+ "reqwest",
+ "scraper",
+ "serde",
+ "url",
+ "xdg",
+]
+
+[[package]]
 name = "slab"
 version = "0.4.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2200,24 +2218,6 @@ checksum = "5a6580f308b1fad9207618087a65c04e7a10bc77e02c8e84e9b00dd4b12fa0bb"
 dependencies = [
  "js-sys",
  "wasm-bindgen",
-]
-
-[[package]]
-name = "webapp-manager-rs"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "gio",
- "glib",
- "gtk4",
- "image",
- "rand 0.8.5",
- "regex",
- "reqwest",
- "scraper",
- "serde",
- "url",
- "xdg",
 ]
 
 [[package]]

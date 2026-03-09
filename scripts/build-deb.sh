@@ -2,7 +2,7 @@
 set -euo pipefail
 
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-PKG_NAME="webapp-manager-rs"
+PKG_NAME="sitedock"
 ARCH="$(dpkg --print-architecture)"
 VERSION="$(grep -m1 '^version' "${PROJECT_DIR}/Cargo.toml" | sed -E 's/version\s*=\s*"([^"]+)"/\1/')"
 OUT_DIR="${PROJECT_DIR}/dist"
@@ -27,8 +27,8 @@ mkdir -p \
 install -m 0755 "${PROJECT_DIR}/target/release/${PKG_NAME}" "${BUILD_ROOT}/usr/bin/${PKG_NAME}"
 install -m 0644 "${PROJECT_DIR}/packaging/${PKG_NAME}.desktop" "${BUILD_ROOT}/usr/share/applications/${PKG_NAME}.desktop"
 
-if [[ -f "${PROJECT_DIR}/resources/webapp-manager.svg" ]]; then
-  install -m 0644 "${PROJECT_DIR}/resources/webapp-manager.svg" "${BUILD_ROOT}/usr/share/icons/hicolor/scalable/apps/${PKG_NAME}.svg"
+if [[ -f "${PROJECT_DIR}/resources/sitedock.svg" ]]; then
+  install -m 0644 "${PROJECT_DIR}/resources/sitedock.svg" "${BUILD_ROOT}/usr/share/icons/hicolor/scalable/apps/${PKG_NAME}.svg"
 fi
 
 cat > "${BUILD_ROOT}/DEBIAN/control" <<CONTROL
@@ -37,9 +37,9 @@ Version: ${VERSION}
 Section: utils
 Priority: optional
 Architecture: ${ARCH}
-Maintainer: Web Apps Rust Maintainers <maintainers@example.com>
+Maintainer: SiteDock Maintainers <maintainers@example.com>
 Depends: libc6 (>= 2.31), libgtk-4-1
-Description: Web Apps manager based on Linux Mint Web App Manager
+Description: SiteDock web app manager for Linux
  GTK4 + Rust desktop app to create and manage website launchers.
 CONTROL
 

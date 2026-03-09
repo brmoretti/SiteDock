@@ -1,8 +1,8 @@
 [Desktop Entry]
-Name=Web Apps (Rust)
+Name=SiteDock
 Comment=Manage websites as desktop apps
-Exec=webapp-manager-rs
-Icon=webapp-manager-rs
+Exec=sitedock
+Icon=sitedock
 Terminal=false
 Type=Application
 Categories=Network;Utility;

@@ -31,7 +31,7 @@ jobs:
       - name: Upload workflow artifact
         uses: actions/upload-artifact@v4
         with:
-          name: deb-package
+          name: sitedock-deb-package
           path: dist/*.deb
 
       - name: Attach .deb to GitHub Release

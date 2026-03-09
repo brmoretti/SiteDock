@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-APP_ID="org.x.webapp-manager-rs"
-BIN_NAME="webapp-manager-rs"
+APP_ID="org.x.sitedock"
+BIN_NAME="sitedock"
 INSTALL_ROOT="${HOME}/.local"
 
 rm -f "${INSTALL_ROOT}/bin/${BIN_NAME}"
